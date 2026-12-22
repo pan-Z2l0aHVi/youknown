@@ -30,7 +30,7 @@ export default function FabBar() {
       id: 'book',
       icon: <RiBookOpenLine className="text-20px" />,
       handler: () => {
-        window.open('https://youknown.cc/book/')
+        window.open('https://youknown.greypan.com/book/')
       }
     }
   ]

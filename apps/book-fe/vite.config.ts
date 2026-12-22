@@ -16,7 +16,7 @@ export default defineConfig(({ mode, command }) => {
   const env = loadEnv(mode, process.cwd())
   const isBuild = command === 'build'
   return {
-    base: isBuild ? env.VITE_CDN_BASE_URL : '',
+    base: isBuild ? '/book/' : '',
     plugins: [
       basicSsl(),
       http2Proxy({
@@ -36,7 +36,7 @@ export default defineConfig(({ mode, command }) => {
         devOptions: {
           enabled: true
         },
-        base: isBuild ? `${env.VITE_BASE_URL}/` : '',
+        base: isBuild ? `${env.VITE_BASE_URL}/book/` : '',
         injectRegister: null,
         manifest: {
           name: 'Book',
@@ -47,7 +47,7 @@ export default defineConfig(({ mode, command }) => {
           theme_color: '#ffffff',
           icons: [
             {
-              src: '/branch.png',
+              src: `${isBuild ? '/book/' : '/'}branch.png`,
               sizes: '512x512',
               type: 'image/png'
             }

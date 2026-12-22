@@ -14,7 +14,7 @@ export default defineConfig(({ mode, command }) => {
   const env = loadEnv(mode, process.cwd())
   const isBuild = command === 'build'
   return {
-    base: isBuild ? env.VITE_CDN_BASE_URL : '',
+    base: isBuild ? '/' : '',
     plugins: [
       basicSsl(),
       http2Proxy({

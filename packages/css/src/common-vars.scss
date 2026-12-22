@@ -39,9 +39,9 @@ $shadow-m: var(
   0 9px 28px 8px rgb(0, 0, 0, 0.05)
 );
 $shadow-l: var(--ui-shadow-l, rgb(14, 18, 22, 0.35) 0 10px 38px -10px, rgb(14, 18, 22, 0.2) 0 10px 20px -15px);
-$radius-s: var(--ui-radius-s, 2px);
-$radius-m: var(--ui-radius-m, 4px);
-$radius-l: var(--ui-radius-l, 8px);
+$radius-s: var(--ui-radius-s, 4px);
+$radius-m: var(--ui-radius-m, 8px);
+$radius-l: var(--ui-radius-l, 12px);
 $round: 999vmax;
 $opacity-disabled: var(--ui-opacity-disabled, 0.4);
 $duration-f: var(--ui-duration-f, 150ms);

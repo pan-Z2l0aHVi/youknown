@@ -1,6 +1,6 @@
 import { checkElementInContainer, is, omit } from '@youknown/utils/src'
 import type { MutableRefObject, SetStateAction } from 'react'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import ReactDOM from 'react-dom'
 
 import { useEvent } from './useEvent'
@@ -27,6 +27,8 @@ export function useInfinity<T extends any[], S extends any[]>(
   const [page, setPage] = useState(initialPage)
   const [pageSize, setPageSize] = useState(initialPageSize)
   const [noMore, setNoMore] = useState(false)
+  const hasLoadedRef = useRef(false)
+  const wasIntersectingRef = useRef(false)
 
   const isIntersecting = useIntersection(opts.target, opts.observerInit)
   let { ready = true } = opts
@@ -39,6 +41,7 @@ export function useInfinity<T extends any[], S extends any[]>(
     ready,
     onSuccess(data, params) {
       fetchOpts.onSuccess?.(data, params)
+      hasLoadedRef.current = true
       const noMoreData = !data.length
       flushSync(() => {
         setNoMore(noMoreData)
@@ -75,6 +78,14 @@ export function useInfinity<T extends any[], S extends any[]>(
   const [data, setData] = useState(fetchResult.data ?? [])
   const { run, ...rest } = omit(fetchResult, 'data', 'mutate')
   const loadMore = useEvent(run)
+  useEffect(() => {
+    const justEntered = isIntersecting && !wasIntersectingRef.current
+    wasIntersectingRef.current = isIntersecting
+    if (opts.manual && opts.target && justEntered && hasLoadedRef.current && !noMore) {
+      loadMore()
+    }
+  }, [isIntersecting, loadMore, noMore, opts.manual, opts.target])
+
   const changePage = useEvent((arg: SetStateAction<number>) => {
     if (is.function(arg)) {
       setPage(p => {
@@ -90,6 +101,7 @@ export function useInfinity<T extends any[], S extends any[]>(
   })
 
   const reset = useEvent(() => {
+    hasLoadedRef.current = false
     setPage(1)
     setPageSize(initialPageSize)
     setNoMore(false)

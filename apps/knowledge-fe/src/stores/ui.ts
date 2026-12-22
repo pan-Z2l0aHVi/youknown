@@ -115,10 +115,10 @@ const primary_color_effect = async (primary_color: UIState['primary_color']) => 
   setRootStyle({
     '--ui-color-primary': primary_color
   })
-  const { mix } = await import('chroma-js')
+  const { default: chroma } = await import('chroma-js')
   setRootStyle({
-    '--ui-color-primary-hover': mix(primary_color, '#fff', 0.1).hex(),
-    '--ui-color-primary-active': mix(primary_color, '#000', 0.2).hex()
+    '--ui-color-primary-hover': chroma.mix(primary_color, '#fff', 0.1).hex(),
+    '--ui-color-primary-active': chroma.mix(primary_color, '#000', 0.2).hex()
   })
 }
 const radius_effect = (radius: UIState['radius']) => {

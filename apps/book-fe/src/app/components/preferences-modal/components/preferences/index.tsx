@@ -14,12 +14,12 @@ const style_options: StyleItem[] = [
   },
   {
     id: 2,
-    radius: [2, 4, 6],
+    radius: [4, 8, 12],
     desc: () => t('setting.corners')
   },
   {
     id: 3,
-    radius: [4, 8, 12],
+    radius: [6, 12, 16],
     desc: () => t('setting.large_corners')
   }
 ]

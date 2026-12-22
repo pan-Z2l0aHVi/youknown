@@ -127,7 +127,7 @@ export default function Sidebar() {
         )}
       >
         <TransitionLink className="block w-max ml-6px" to="/">
-          <Image className="w-32px h-32px" alt="Branch" src="/branch.png" />
+          <Image className="w-32px h-32px" alt="Branch" src={`${import.meta.env.BASE_URL}branch.png`} />
         </TransitionLink>
       </div>
 

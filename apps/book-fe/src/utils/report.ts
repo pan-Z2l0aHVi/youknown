@@ -1,4 +1,4 @@
-import { Tracker } from '@youknown/utils/src'
+import { storage, Tracker } from '@youknown/utils/src'
 
 interface ReportParams {
   event: string
@@ -7,7 +7,13 @@ interface ReportParams {
 }
 
 const tracker = new Tracker({
-  url: '/proxy/common/report'
+  url: '/proxy/common/report',
+  formatter(paramsList) {
+    return {
+      token: storage.local.get<string>('token') ?? '',
+      data: paramsList
+    }
+  }
 })
 
 export function report<T extends ReportParams>(params: T) {

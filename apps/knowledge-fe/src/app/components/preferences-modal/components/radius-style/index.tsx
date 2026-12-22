@@ -19,11 +19,11 @@ export const style_options: RadiusStyleItem[] = [
   },
   {
     id: RADIUS_ID.CORNERS,
-    radius: [2, 4, 6]
+    radius: [4, 8, 12]
   },
   {
     id: RADIUS_ID.LARGE_CORNERS,
-    radius: [4, 8, 12]
+    radius: [6, 12, 16]
   }
 ]
 

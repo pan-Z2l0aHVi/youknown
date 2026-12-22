@@ -68,23 +68,9 @@ interface TransformOptions {
   sharpen?: number
   w?: number
 }
-export function transform_img_cdn(url?: string, options: TransformOptions = {}): string {
+export function transform_img_cdn(url?: string, _options: TransformOptions = {}): string {
   if (!url) {
     return ''
   }
-  if (!Object.keys(options).length) {
-    return url
-  }
-  const dpr = window.devicePixelRatio
-  if (options.w) {
-    options.w = Math.ceil(dpr * options.w)
-  }
-  if (options.h) {
-    options.h = Math.ceil(dpr * options.h)
-  }
-  const keys = Object.keys(options) as (keyof TransformOptions)[]
-  const options_path = keys.reduce((pre, cur) => {
-    return `${pre ? `${pre},` : ''}${cur}=${options[cur]}`
-  }, '')
-  return `${import.meta.env.VITE_CDN_BASE_URL}/cdn-cgi/image/${options_path}/${url}`
+  return url
 }
