@@ -47,9 +47,9 @@ export default () => {
           editor.setEditable(true)
           index++
           const imgList = [
-            'https://cdn.youknown.cc/0_TIpEV0K3CNndMVp3.jpg',
-            'https://cdn.youknown.cc/1_8-TebwsnSySykwhgbbXUQQ.jpg',
-            'https://cdn.youknown.cc/1_moJeTvW97yShLB7URRj5Kg.png'
+            'https://youknown-cdn.greypan.com/0_TIpEV0K3CNndMVp3.jpg',
+            'https://youknown-cdn.greypan.com/1_8-TebwsnSySykwhgbbXUQQ.jpg',
+            'https://youknown-cdn.greypan.com/1_moJeTvW97yShLB7URRj5Kg.png'
           ]
           if (index > imgList.length - 1) {
             index = 0

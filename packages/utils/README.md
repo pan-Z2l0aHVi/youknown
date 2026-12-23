@@ -4,6 +4,6 @@ English | [简体中文](./README.CN.md)
 
 ## Online website
 
-Development documents: [https://youknown.cc/book/](https://youknown.cc/book/)
+Development documents: [https://youknown.greypan.com/book/](https://youknown.greypan.com/book/)
 
-Case: [https://youknown.cc](https://youknown.cc)
+Case: [https://youknown.greypan.com](https://youknown.greypan.com)

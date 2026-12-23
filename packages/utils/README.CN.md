@@ -4,6 +4,6 @@
 
 ## 线上地址
 
-开发文档：[https://youknown.cc/book/](https://youknown.cc/book/)
+开发文档：[https://youknown.greypan.com/book/](https://youknown.greypan.com/book/)
 
-案例：[https://youknown.cc](https://youknown.cc)
+案例：[https://youknown.greypan.com](https://youknown.greypan.com)

@@ -9,7 +9,7 @@ import { parseGIFFrame } from '@/utils/gif'
 export default () => {
   return (
     <>
-      <GIFLazyImage src="https://cdn.youknown.cc/2854ea38-0dd5-40e4-8552-b0e45c75f72b/asdffd.gif" />
+      <GIFLazyImage src="https://youknown-cdn.greypan.com/2854ea38-0dd5-40e4-8552-b0e45c75f72b/asdffd.gif" />
     </>
   )
 }

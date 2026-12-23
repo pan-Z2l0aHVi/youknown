@@ -4,6 +4,6 @@ English | [简体中文](./README.CN.md)
 
 ## Online website
 
-Development documents: [https://youknown.cc/book/rich_text_editor](https://youknown.cc/book/rich_text_editor)
+Development documents: [https://youknown.greypan.com/book/rich_text_editor](https://youknown.greypan.com/book/rich_text_editor)
 
-Case: [https://youknown.cc](https://youknown.cc)
+Case: [https://youknown.greypan.com](https://youknown.greypan.com)

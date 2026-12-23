@@ -4,6 +4,6 @@ English | [简体中文](./README.CN.md)
 
 ## Online website
 
-Development documents: [https://youknown.cc/book/ui_components](https://youknown.cc/book/ui_components)
+Development documents: [https://youknown.greypan.com/book/ui_components](https://youknown.greypan.com/book/ui_components)
 
-Case: [https://youknown.cc](https://youknown.cc)
+Case: [https://youknown.greypan.com](https://youknown.greypan.com)

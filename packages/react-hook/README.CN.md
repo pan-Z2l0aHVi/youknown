@@ -4,6 +4,6 @@
 
 ## 线上地址
 
-开发文档：[https://youknown.cc/book/hooks](https://youknown.cc/book/hooks)
+开发文档：[https://youknown.greypan.com/book/hooks](https://youknown.greypan.com/book/hooks)
 
-案例：[https://youknown.cc](https://youknown.cc)
+案例：[https://youknown.greypan.com](https://youknown.greypan.com)

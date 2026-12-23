@@ -4,6 +4,6 @@
 
 ## 线上地址
 
-开发文档：[https://youknown.cc/book/rich_text_editor](https://youknown.cc/book/rich_text_editor)
+开发文档：[https://youknown.greypan.com/book/rich_text_editor](https://youknown.greypan.com/book/rich_text_editor)
 
-案例：[https://youknown.cc](https://youknown.cc)
+案例：[https://youknown.greypan.com](https://youknown.greypan.com)
